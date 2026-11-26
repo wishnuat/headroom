@@ -22,3 +22,11 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# preview / demo output
+preview/out/
+preview/*.txt
+preview/*.err
+preview/*.log
+demo-video/out/
+
